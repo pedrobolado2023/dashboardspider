@@ -1,0 +1,33 @@
+SITE_ID: cmnb1ekmg02z6uw3ksiuuic94
+NAME: Enjoy Olimpia Park Resort
+URL: https://book.omnibees.com/hotelresults?c=2851&q=8598&hotel_folder=&NRooms=1&CheckIn=30032026&CheckOut=31032026&ad=2&ch=0&ag=&Code=&group_code=&loyalty_code=&lang=pt-BR&currencyId=16
+STATUS: COMPLETED
+
+--- LOGS ---
+[2026-03-30T23:51:32.150Z] INFO: Extração finalizada com sucesso. 0 registros obtidos.
+[2026-03-30T23:51:16.156Z] INFO: Executando extração de dados via Playwright Engine...
+[2026-03-30T23:51:16.130Z] INFO: Iniciando extração (2026-04-07) para o alvo: Enjoy Olimpia Park Resort
+[2026-03-30T23:51:13.076Z] INFO: Extração finalizada com sucesso. 0 registros obtidos.
+[2026-03-30T23:50:56.415Z] INFO: Executando extração de dados via Playwright Engine...
+[2026-03-30T23:50:56.388Z] INFO: Iniciando extração (2026-04-06) para o alvo: Enjoy Olimpia Park Resort
+[2026-03-30T23:50:53.339Z] INFO: Extração finalizada com sucesso. 0 registros obtidos.
+[2026-03-30T23:50:36.839Z] INFO: Executando extração de dados via Playwright Engine...
+[2026-03-30T23:50:36.716Z] INFO: Iniciando extração (2026-04-05) para o alvo: Enjoy Olimpia Park Resort
+[2026-03-30T23:50:33.673Z] INFO: Extração finalizada com sucesso. 0 registros obtidos.
+[2026-03-30T23:50:17.313Z] INFO: Executando extração de dados via Playwright Engine...
+[2026-03-30T23:50:17.294Z] INFO: Iniciando extração (2026-04-04) para o alvo: Enjoy Olimpia Park Resort
+[2026-03-30T23:50:14.226Z] INFO: Extração finalizada com sucesso. 0 registros obtidos.
+[2026-03-30T23:49:58.178Z] INFO: Executando extração de dados via Playwright Engine...
+[2026-03-30T23:49:58.161Z] INFO: Iniciando extração (2026-04-03) para o alvo: Enjoy Olimpia Park Resort
+[2026-03-30T23:49:55.099Z] INFO: Extração finalizada com sucesso. 0 registros obtidos.
+[2026-03-30T23:49:39.054Z] INFO: Executando extração de dados via Playwright Engine...
+[2026-03-30T23:49:39.035Z] INFO: Iniciando extração (2026-04-02) para o alvo: Enjoy Olimpia Park Resort
+[2026-03-30T23:49:35.879Z] INFO: Extração finalizada com sucesso. 0 registros obtidos.
+[2026-03-30T23:49:19.910Z] INFO: Executando extração de dados via Playwright Engine...
+
+--- EXTRACTIONS ---
+[2026-03-30T23:51:32.110Z] Data length: 2
+[2026-03-30T23:51:13.032Z] Data length: 2
+[2026-03-30T23:50:53.303Z] Data length: 2
+[2026-03-30T23:50:33.633Z] Data length: 2
+[2026-03-30T23:50:14.191Z] Data length: 2

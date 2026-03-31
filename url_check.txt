@@ -1,0 +1,40 @@
+﻿URL: https://book.omnibees.com/hotelresults?q=9924&lang=pt-PT&version=4&CheckIn=&CheckOut=&NRooms=1&ad=2
+Template: https://book.omnibees.com/hotelresults?q=9924&lang=pt-PT&version=4&CheckIn={checkin}&CheckOut={checkout}&NRooms=1&ad=2
+node : [eval]:1
+No linha:1 caractere:1
++ node -e "const {PrismaClient
+}=require('@prisma/client');co
+nst p=new P ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo          : 
+    NotSpecified: ([eval]:1:  
+  String) [], RemoteExcepti   
+ on
+    + FullyQualifiedErrorId : 
+    NativeCommandError
+ 
+const {PrismaClient}=require('
+@prisma/client');const p=new P
+rismaClient();p.site.findFirst
+({where:{name:{contains:'Nacio
+nal'}}}).then(s=>{console.log(
+'URL:',s.url);console.log('Tem
+plate:',s.urlTemplate)}).final
+ly(()=>p.disconnect())
+                              
+                              
+                              
+                              
+                              
+                              
+                              
+         ^
+
+TypeError: p.disconnect is 
+not a function
+    at [eval]:1:220
+    at <anonymous>
+
+Node.js v22.19.0

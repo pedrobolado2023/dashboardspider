@@ -1,0 +1,22 @@
+﻿FOR DATE: 2026-03-26
+nome_do_quarto count: 2
+valor_da_diaria count: 71
+centavos_da_diaria count: 71
+
+First 10 prices: [
+  '971',  '971',
+  '971',  '891',
+  '891',  '1069',
+  '1069', '891',
+  '891',  '891'
+]
+First 10 rooms: [ 'Hotel Nacional Rio de Janeiro', 'Hotel Nacional Rio de Janeiro' ]
+First 10 cents: [
+  ',99', ',99', ',99',
+  ',00', ',00', ',20',
+  ',20', ',00', ',00',
+  ',00'
+]
+
+Unique prices: ["971","891","1069","810","1052","1263","972","1166"]
+Min price (non-zero): 810

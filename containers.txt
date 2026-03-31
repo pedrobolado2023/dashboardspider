@@ -1,0 +1,60 @@
+﻿POTENTIAL ROOM CONTAINERS:
+[
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  },
+  {
+    "class": "rate_plan roomrateinfo rateplan_step2 ",
+    "text": "                          "
+  }
+]
+OmniBees v4 common selectors count: 0

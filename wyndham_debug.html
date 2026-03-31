@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head>
+	<link rel="preload" as="style" href="https://book.omnibees.com/build/assets/css/error-page-CG4Dzpa8.css"><link rel="stylesheet" href="https://book.omnibees.com/build/assets/css/error-page-CG4Dzpa8.css"></head>
+
+<body id="error_page">
+	<div class="no_result">
+		<div class="no_result_circle_left">
+			<img src="https://book.omnibees.com/v4/icons/error_404_img_v4.svg">
+		</div>
+		<div class="no_result_text_right">
+			<div class="no_result_title"><span>Oops!</span> Não encontramos <br> o que você está procurando!</div>
+			<div class="no_result_text">Não foi possivel encontrar o que você estava buscando. Volte ao início para continuar a planejar a sua viagem.</div>
+			
+			 			<div class="no_result_error">Erro 404</div>
+		</div>
+	</div>
+<script>
+if (typeof $ !== 'undefined') {
+    
+    $.ajaxSetup({
+        headers: {
+        'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+        },error: function(jqXHR, textStatus, errorThrown) {
+            if (jqXHR.status === 419) {
+                if ($('#session_timeout').length>0) {
+                    $('#session_timeout').modal('show');
+                }else if($('#session-expired').length>0) {
+                    $('#session-expired').modal('show'); 
+                }
+            }
+            if (jqXHR.status === 500) {
+                let url = new URL(window.location.href);
+                let doReload = false;
+                let pathname = this.url;
+                if (
+                    pathname.includes('step2save') ||
+                    pathname.includes('step3save') ||
+                    pathname.includes('step4save') ||
+                    pathname.includes('step2payment')
+                ) {
+                    doReload = true;
+                }
+            
+                if (doReload) {
+                
+                    var errredir = url.searchParams.get('errredir');
+                    if (errredir !== null && !isNaN(errredir)) {
+                        errredir = parseInt(errredir);
+                        errredir += 1; 
+                    } else {
+                        errredir = 1;
+                    }
+                
+                    url.searchParams.set("errredir", errredir);
+                    window.location.href = url.toString();
+                }
+            }
+        }
+    });
+}
+</script><script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;0d6c797e535c43b1840096b99c85b628&quot;,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+
+
+</body></html>

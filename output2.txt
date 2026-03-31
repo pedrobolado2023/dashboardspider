@@ -1,0 +1,35 @@
+﻿=== SITE: Hotel Nacional (Official) | FOR DATE: 25/03/2026
+Items in array: 1
+  Item 0:
+    nome_do_quarto: [Hotel Nacional Rio de Janeiro, Hotel Nacional Rio de Janeiro] (total: 2)
+    valor_da_diaria: [971, 971, 971, 891, 891, 1069, 1069, 891, 891, 891] (total: 71)
+    centavos_da_diaria: [,99, ,99, ,99, ,00, ,00, ,20, ,20, ,00, ,00, ,00] (total: 71)
+
+=== SITE: Hotel Nacional (Official) | FOR DATE: 24/03/2026
+Items in array: 1
+  Item 0:
+    nome_do_quarto: [Hotel Nacional Rio de Janeiro, Hotel Nacional Rio de Janeiro] (total: 2)
+    valor_da_diaria: [971, 971, 971, 891, 891, 1069, 1069, 891, 891, 891] (total: 71)
+    centavos_da_diaria: [,99, ,99, ,99, ,00, ,00, ,20, ,20, ,00, ,00, ,00] (total: 71)
+
+=== SITE: Hotel Nacional (Official) | FOR DATE: 23/03/2026
+Items in array: 1
+  Item 0:
+    nome_do_quarto: [Hotel Nacional Rio de Janeiro, Hotel Nacional Rio de Janeiro] (total: 2)
+    valor_da_diaria: [971, 971, 971, 891, 891, 1069, 1069, 891, 891, 891] (total: 71)
+    centavos_da_diaria: [,99, ,99, ,99, ,00, ,00, ,20, ,20, ,00, ,00, ,00] (total: 71)
+
+=== SITE: Hotel Nacional (Official) | FOR DATE: 22/03/2026
+Items in array: 1
+  Item 0:
+    nome_do_quarto: [Hotel Nacional Rio de Janeiro, Hotel Nacional Rio de Janeiro] (total: 2)
+    valor_da_diaria: [971, 971, 971, 891, 891, 1069, 1069, 891, 891, 891] (total: 71)
+    centavos_da_diaria: [,99, ,99, ,99, ,00, ,00, ,20, ,20, ,00, ,00, ,00] (total: 71)
+
+=== SITE: Hotel Nacional (Official) | FOR DATE: 21/03/2026
+Items in array: 1
+  Item 0:
+    nome_do_quarto: [Hotel Nacional Rio de Janeiro, Hotel Nacional Rio de Janeiro] (total: 2)
+    valor_da_diaria: [971, 971, 971, 891, 891, 1069, 1069, 891, 891, 891] (total: 71)
+    centavos_da_diaria: [,99, ,99, ,99, ,00, ,00, ,20, ,20, ,00, ,00, ,00] (total: 71)
+

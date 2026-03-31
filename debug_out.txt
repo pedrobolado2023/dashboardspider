@@ -1,0 +1,30 @@
+﻿
+=== FOR DATE: 19/03/2026 ===
+Total de precos no array: 71
+Valores v├ílidos (71): 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810
+M├¡nimo: R$ 810
+Primeiros 5 PRECOS raw: 971, 971, 971, 891, 891
+
+=== FOR DATE: 20/03/2026 ===
+Total de precos no array: 71
+Valores v├ílidos (71): 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810
+M├¡nimo: R$ 810
+Primeiros 5 PRECOS raw: 971, 971, 971, 891, 891
+
+=== FOR DATE: 20/03/2026 ===
+Total de precos no array: 71
+Valores v├ílidos (71): 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810
+M├¡nimo: R$ 810
+Primeiros 5 PRECOS raw: 971, 971, 971, 891, 891
+
+=== FOR DATE: 21/03/2026 ===
+Total de precos no array: 71
+Valores v├ílidos (71): 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810
+M├¡nimo: R$ 810
+Primeiros 5 PRECOS raw: 971, 971, 971, 891, 891
+
+=== FOR DATE: 21/03/2026 ===
+Total de precos no array: 71
+Valores v├ílidos (71): 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810, 810
+M├¡nimo: R$ 810
+Primeiros 5 PRECOS raw: 971, 971, 971, 891, 891

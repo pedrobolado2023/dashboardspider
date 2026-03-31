@@ -1,0 +1,9 @@
+--- OLIMPIA PARK ---
+ID: cmnb1ekmg02z6uw3ksiuuic94
+CONFIG: {"parentSelector":".room-item","fields":{"title":".room-name","price":".price-total-value"},"paginationSelector":null}
+URL: https://book.omnibees.com/hotelresults?c=2851&q=8598&hotel_folder=&NRooms=1&CheckIn=30032026&CheckOut=31032026&ad=2&ch=0&ag=&Code=&group_code=&loyalty_code=&lang=pt-BR&currencyId=16
+
+--- RAÍZES (Reference) ---
+ID: cmnayle8b00bpuw3ke3baz6nn
+CONFIG: {"parentSelector":".rate_plan","fields":{"tariff_name":".rate_name","total_price":".price-total-bold"},"paginationSelector":null}
+URL: https://book.omnibees.com/hotelresults?c=2851&q=12140&hotel_folder=&NRooms=1&CheckIn=30032026&CheckOut=31032026&ad=2&ch=0&ag=&Code=&group_code=&loyalty_code=&lang=pt-BR&currencyId=16

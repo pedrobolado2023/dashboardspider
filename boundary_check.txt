@@ -1,0 +1,14 @@
+=== DATA: 19/03/2026 ===
+Quartos detectados: Hotel Nacional Rio de Janeiro, Hotel Nacional Rio de Janeiro
+Boundary detectado no index: 13 (de 71 total)
+Precos dos quartos reais [0..12]: 971, 971, 971, 891, 891, 1069, 1069, 891, 891, 891, 810, 1052, 1263
+MINIMO REAL: R$ 810
+Valores do calendário (58 itens): 810, 972, 1166, 1263
+
+=== DATA: 20/03/2026 ===
+Quartos detectados: Hotel Nacional Rio de Janeiro, Hotel Nacional Rio de Janeiro
+Boundary detectado no index: 13 (de 71 total)
+Precos dos quartos reais [0..12]: 971, 971, 971, 891, 891, 1069, 1069, 891, 891, 891, 810, 1052, 1263
+MINIMO REAL: R$ 810
+Valores do calendário (58 itens): 810, 972, 1166, 1263
+

@@ -1,0 +1,16 @@
+﻿{
+  "id": "cmmzp76p10000uw90izl5cofa",
+  "name": "Wyndham Ol├¡mpia Royal Hotels (Proper)",
+  "url": "https://book.omnibees.com/hotelresults?c=6366&q=10883&currencyId=16&lang=pt-BR&NRooms=1&ad=1&ch=0",
+  "urlTemplate": "https://book.omnibees.com/hotelresults?c=6366&q=10883&currencyId=16&lang=pt-BR&NRooms=1&CheckIn={checkin}&CheckOut={checkout}&ad=1&ch=0",
+  "instructions": "OmniBees v4 results code 10883. Container .rate_plan, price .price-total-bold, room .rate_name",
+  "status": "RUNNING",
+  "lastRun": "2026-03-27T01:49:37.840Z",
+  "config": "{\"parentSelector\":\".rate_plan\",\"fields\":{\"valor_da_diaria\":\".price-total-bold, .price_value, .total-value\",\"nome_do_quarto\":\".rate_name, .room_name\"}}",
+  "proxyHost": null,
+  "proxyPort": null,
+  "proxyUser": null,
+  "proxyPass": null,
+  "createdAt": "2026-03-21T02:17:43.333Z",
+  "updatedAt": "2026-03-27T01:59:54.007Z"
+}

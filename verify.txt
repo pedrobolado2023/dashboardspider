@@ -1,0 +1,8 @@
+﻿ID: cmmyaqq2h0000uwgwcltt6bnh
+Nome: Hotel Nacional (Official)
+URL: https://book.omnibees.com/hotelresults?q=9924&lang=pt-PT&version=4&CheckIn=&CheckOut=&NRooms=1&ad=2
+Template: https://book.omnibees.com/hotelresults?q=9924&lang=pt-PT&version=4&CheckIn={checkin}&CheckOut={checkout}&NRooms=1&ad=2
+Instrucoes (primeiros 200 chars): Voc├¬ est├í analisando a p├ígina de resultados de busca de um hotel.
+A p├ígina mostra uma LISTA DE QUARTOS dispon├¡veis para a data de check-in selecionada no formul├írio de busca.
+Cada quarto tem: nome do 
+Config: {}

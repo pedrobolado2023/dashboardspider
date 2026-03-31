@@ -1,0 +1,11 @@
+--- OLIMPIA PARK ---
+NAME: Enjoy Olimpia Park Resort
+CONFIG: {"parentSelector":".room-item","fields":{"title":".room-name","price":".price-total-value"},"paginationSelector":null}
+
+--- RAÍZES (Working) ---
+NAME: Hot Beach Raízes
+CONFIG: {"parentSelector":".rate_plan","fields":{"tariff_name":".rate_name","total_price":".price-total-bold"},"paginationSelector":null}
+
+--- SOLAR DAS ÁGUAS ---
+NAME: Enjoy Solar das Águas Park Resort
+CONFIG: {"parentSelector":".rate_plan","fields":{"room_name":".room_name","total_price":".price-total-bold","price_per_night":".price-night div","currency":".currency_symbol_price"},"paginationSelector":null}

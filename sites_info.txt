@@ -1,0 +1,15 @@
+﻿Sites cadastrados:
+  ID: cmmya8nus0001uwk8qh4ax4zf
+  Nome: teste q-aura
+  URL: https://book.omnibees.com/hotelresults?q=9924&lang=pt-PT&version=4&CheckIn=&CheckOut=&NRooms=1&ad=2&ch=0&ag=&Code=&_gl=1*1d684xs*_gcl_au*MTYxNTQwODgwNy4xNzczOTc0MTc4*_ga*MTg1ODI3NDg1OC4xNzczOTc0MTc4*_ga_QFBP4N54XF*czE3NzM5NzQxNzgkbzEkZzAkdDE3NzM5NzQxNzgkajYwJGwwJGgw*_ga_R6EN876N5Q*czE3NzM5NzQxNzgkbzEkZzAkdDE3NzM5NzQxNzgkajYwJGwwJGgw
+  Template: null
+  Instrucoes: extraia todos os dados
+  Config length: 535
+---
+  ID: cmmyaqq2h0000uwgwcltt6bnh
+  Nome: Hotel Nacional (Official)
+  URL: https://book.omnibees.com/hotelresults?q=9924&lang=pt-PT&version=4&CheckIn=&CheckOut=&NRooms=1&ad=2
+  Template: https://book.omnibees.com/hotelresults?q=9924&lang=pt-PT&version=4&CheckIn={checkin}&CheckOut={checkout}&NRooms=1&ad=2
+  Instrucoes: Encontre os nomes dos quartos e os valores das di├írias.
+  Config length: 185
+---

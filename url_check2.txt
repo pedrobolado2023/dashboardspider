@@ -1,0 +1,3 @@
+URL: https://book.omnibees.com/hotelresults?q=9924&lang=pt-PT&version=4&CheckIn=&CheckOut=&NRooms=1&ad=2
+Template: https://book.omnibees.com/hotelresults?q=9924&lang=pt-PT&version=4&CheckIn={checkin}&CheckOut={checkout}&NRooms=1&ad=2
+Test URL for 22/03: https://book.omnibees.com/hotelresults?q=9924&lang=pt-PT&version=4&CheckIn=22032026&CheckOut=23032026&NRooms=1&ad=2
